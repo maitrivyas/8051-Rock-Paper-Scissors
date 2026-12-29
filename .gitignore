@@ -1,0 +1,24 @@
+# Keil uVision user-specific settings
+*.uvopt
+*.uvoptx
+*.uvgui
+*.uvgui.*
+
+# Keil generated build folders and intermediate files
+Listings/
+Objects/
+*.lnp
+*.plg
+*.dep
+*.crf
+*.m51
+*.map
+*.lst
+*.obj
+*.o
+*.build_log.htm
+
+# Editor and operating-system files
+*.bak
+.DS_Store
+Thumbs.db
